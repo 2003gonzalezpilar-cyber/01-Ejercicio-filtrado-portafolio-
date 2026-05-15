@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Portafolio</title>
+    <link rel="stylesheet" href="CSS/style_proyectos.css">
+    <script src="proyectos.js"></script>
+</head>
+<body>
+
+<header>
+        <!--quitarle al nav los div y sacarlos fuera // sorry no ma dao tiempo asique asi se queda hasta nuevo aviso-->
+        <nav>
+            <!--añadir logo en svg-->
+            <div>
+                <p>logo</p>
+            </div>
+            <div class="menu">
+                <ul>
+                    <li><a href="index.html">INICIO</a></li>
+                    <li><a href="proyectos.html">PROYECTOS</a></li>
+                </ul>
+            </div>
+            <div>
+                <ul>
+                    <li><a href="https://www.instagram.com/" target="_blank">instagram</a></li>
+                    <li><a href="https://www.facebook.com/" target="_blank">facebook</a></li>
+                    <li><a href="https://www.pinterest.com/" target="_blank">pinterest</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <h1 class="titulo">Proyectos</h1>
+
+        <div class="filtros">
+            <button class="boton-filtro activo" data-categoria="todos">TODOS</button>
+            <button class="boton-filtro" data-categoria="web">WEB</button>
+            <button class="boton-filtro" data-categoria="diseno">DISEÑO GRÁFICO</button>
+        </div>
+
+        <div class="cuadricula-proyectos">
+            
+            <div class="tarjeta-proyecto" data-categoria="web">
+                <div class="imagen-proyecto">
+                    <img src="https://picsum.photos/id/684/600/400" alt="">
+                    <span class="etiqueta-categoria">WEB</span>
+                </div>
+                <h3 class="titulo-proyecto">Proyecto 1</h3>
+                <p class="descripcion-proyecto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus sapiente earum voluptatibus dignissimos beatae</p>
+            </div>
+
+            <div class="tarjeta-proyecto" data-categoria="diseno">
+                <div class="imagen-proyecto">
+                    <img src="https://picsum.photos/id/685/600/400" alt="Proyecto Gráfico 1">
+                    <span class="etiqueta-categoria">DISEÑO GRÁFICO</span>
+                </div>
+                <h3 class="titulo-proyecto">Proyecto Gráfico 1</h3>
+                <p class="descripcion-proyecto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus sapiente earum voluptatibus dignissimos beatae</p>
+            </div>
+
+            <div class="tarjeta-proyecto" data-categoria="web">
+                <div class="imagen-proyecto">
+                    <img src="https://picsum.photos/id/686/600/400" alt="Proyecto web 2">
+                    <span class="etiqueta-categoria">WEB</span>
+                </div>
+                <h3 class="titulo-proyecto">Proyecto web 2</h3>
+                <p class="descripcion-proyecto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus sapiente earum voluptatibus dignissimos beatae</p>
+            </div>
+
+            <div class="tarjeta-proyecto" data-categoria="web">
+                <div class="imagen-proyecto">
+                    <img src="https://picsum.photos/id/687/600/400" alt="Proyecto web 3">
+                    <span class="etiqueta-categoria">WEB</span>
+                </div>
+                <h3 class="titulo-proyecto">Proyecto web 3</h3>
+                <p class="descripcion-proyecto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus sapiente earum voluptatibus dignissimos beatae</p>
+            </div>
+
+            <div class="tarjeta-proyecto" data-categoria="diseno">
+                <div class="imagen-proyecto">
+                    <img src="https://picsum.photos/id/688/600/400" alt="Proyecto Gráfico 2">
+                    <span class="etiqueta-categoria">DISEÑO GRÁFICO</span>
+                </div>
+                <h3 class="titulo-proyecto">Proyecto Gráfico 2</h3>
+                <p class="descripcion-proyecto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus sapiente earum voluptatibus dignissimos beatae</p>
+            </div>
+
+            <div class="tarjeta-proyecto" data-categoria="web">
+                <div class="imagen-proyecto">
+                    <img src="https://picsum.photos/id/689/600/400" alt="Proyecto web 4">
+                    <span class="etiqueta-categoria">WEB</span>
+                </div>
+                <h3 class="titulo-proyecto">Proyecto web 4</h3>
+                <p class="descripcion-proyecto">Lorem ipsum dolor sit amet consectetur adipisicing elit. Possimus sapiente earum voluptatibus dignissimos beatae</p>
+            </div>
+
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

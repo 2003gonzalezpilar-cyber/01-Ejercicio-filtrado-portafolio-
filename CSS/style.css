@@ -1,0 +1,338 @@
+:root {
+    --color-primario: #A68B7C;
+    --color-secundario: #2C2C2C;
+    --color-fondo: #FFFFFF;
+    --color-texto: #000000;
+    --color-texto-transparente: rgba(255, 255, 255, 0);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+/* crear utility classes como .red por ejemplo para darle los mismos valores que se repiten */
+
+body {
+    overflow-x: hidden;
+}
+
+
+/**/
+nav {
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    align-items: center;
+    height: 70px;
+    width: 100%;
+    background-color:var(--color-fondo);
+    z-index: 1000;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin: 0 1vw;
+}
+
+nav ul li a {
+    color: var(--color-texto);
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+.menu{
+    margin-left: 17%;
+}
+
+/**/
+.cabecera {
+    background-image: url(../img/montaña.jpg);
+    background-size: cover;
+    background-position: center;
+    min-height: 800px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-end;
+    padding-right: 10%;
+    font-size: 150%;
+    text-align: right;
+}
+
+.cabecera h1 {
+    margin-bottom: 1rem;
+}
+
+.cabecera input {
+    margin-top: 2rem;
+    background-color: var(--color-texto);
+    text-align: center;
+    border-radius: 8px;
+    width: 300px;
+    height: 50px;
+    color: var(--color-fondo);
+    cursor: pointer;
+    border: none;
+}
+
+
+/**/
+.mirada {
+    padding: 75px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.mirada div {
+    width: 45%;
+}
+
+.mirada div p {
+    margin-bottom: 1rem;
+    margin-top: 2rem;
+}
+
+.imagenfotografa {
+    background-image: url(../img/fotografa.jpg);
+    background-size: cover;
+    background-position: center;
+    width: 50%;
+    height: 400px;
+}
+
+/**/
+.proyectos {
+    width: 100%;
+    text-align: center;
+    padding: 5% 0;
+    background-color: var(--color-primario);
+}
+
+.proyectos h1{
+    color: var(--color-fondo);
+    margin-bottom: 3%;
+}
+
+.proyectos div {
+    align-items: center;
+    display: inline-block;
+    width: 450px;
+    height: 700px;
+    margin: 15px;
+    background-color: var(--color-fondo);
+}
+
+.proyectos div p {
+    font-size: 1.5rem;
+    padding-top: 50%;
+}
+
+.fauna {
+    color: var(--color-texto-transparente);
+    background-image: url(../img/palomas.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-fondo);
+    transition: background-color 0.3s ease;
+}
+
+.paisajes {
+    color: var(--color-texto-transparente);
+    background-image: url(../img/nieve.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-fondo);
+    transition: background-color 0.3s ease;
+}
+
+.fotografia-callegera {
+    color: var(--color-texto-transparente);
+    background-image: url(../img/mujer.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-fondo);
+    transition: background-color 0.3s ease;
+}
+/**/
+.trabajemos {
+    padding: 5% 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-image: url(../img/cisne.jpg);
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-fondo);
+    background-blend-mode: multiply;
+  color: var(--color-fondo);
+}
+
+.trabajemos h1 {
+    margin-bottom: 2%;
+}
+
+form {
+    width: 90%;
+    max-width: 500px;
+    text-align: left;
+}
+
+input {
+    width: 100%;
+    height: 40px;
+    background-color: rgba(255, 255, 255, 0.527);
+    border: 1px solid #ccc;
+    margin-bottom: 1rem;
+}
+
+form button{
+    width: 47%;
+    height: 40px;
+    background-color: var(--color-texto);
+    color: var(--color-fondo);
+    border: none;
+    cursor: pointer;
+    margin-bottom: 15%;
+}
+
+.mensaje {
+    height: 100px;
+}
+
+
+/**/
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 2% 5%;
+    background-color: #2C2C2C;
+    color: white;
+}
+
+footer div {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 50px;
+}
+
+footer div p {
+    font-size: 1rem;
+}
+
+footer div ul {
+    display: flex;
+    list-style: none;
+}
+
+footer div ul li {
+    margin: 0 1vw;
+}
+
+footer div ul li a {
+    color: white;
+    text-decoration: none;
+    font-size: 1.2rem;
+}
+
+/**/
+.fauna:hover, 
+.paisajes:hover, 
+.fotografia-callegera:hover {
+    color: rgb(255, 255, 255);
+    background-color: rgba(0, 0, 0, 0.71);
+    background-blend-mode: overlay;
+    cursor: pointer;
+}
+
+
+/* --- BLOQUE RESPONSIVO --- */
+
+@media (max-width: 1024px) {
+    .proyectos div {
+        width: 40%; /* Dos columnas en tablets */
+        height: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    /* Ajuste de Navegación */
+    nav {
+        flex-direction: column;
+        height: auto;
+        padding: 10px 0;
+    }
+    .menu {
+        margin-left: 0;
+        margin-top: 10px;
+    }
+    nav ul li {
+        margin: 5px 10px;
+    }
+
+    /* Sección Cabecera */
+    .cabecera {
+        padding-right: 5%;
+        text-align: center;
+        align-items: center;
+        min-height: 600px;
+    }
+    .cabecera h1 {
+        font-size: 2.5rem;
+    }
+
+    /* Sección La Mirada (Se apila verticalmente) */
+    .mirada {
+        flex-direction: column;
+        padding: 40px 20px;
+    }
+    .mirada div, .imagenfotografa {
+        width: 100%;
+        text-align: center;
+    }
+    .mirada div br {
+        display: none; /* Quita saltos de línea forzados en móvil */
+    }
+
+    /* Sección Proyectos (Cajas una debajo de otra) */
+    .proyectos div {
+        width: 90%;
+        height: 400px;
+        margin: 10px 0;
+    }
+
+    /* Footer */
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        text-align: center;
+    }
+    footer div {
+        height: auto;
+    }
+}
+
+@media (max-width: 480px) {
+    .cabecera h1 {
+        font-size: 1.8rem;
+    }
+    nav ul li a {
+        font-size: 0.9rem;
+    }
+    .proyectos h1 {
+        font-size: 1.5rem;
+    }
+}
